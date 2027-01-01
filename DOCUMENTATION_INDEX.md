@@ -4,6 +4,17 @@ Welcome! Your password security app now has complete Have I Been Pwned API integ
 
 ---
 
+## Current Workspace
+
+The repository includes both the original `project/` application and the React/Flask workspace:
+
+- [QUICK_START.md](QUICK_START.md) - Start the current workspace.
+- [SETUP_GUIDE.md](SETUP_GUIDE.md) - Detailed environment and setup notes.
+- [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md) - Overall system design.
+- [DASHBOARD_ARCHITECTURE.md](DASHBOARD_ARCHITECTURE.md) - Dashboard architecture.
+- [DASHBOARD_IMPLEMENTATION.md](DASHBOARD_IMPLEMENTATION.md) - Dashboard implementation notes.
+- [frontend/README.md](frontend/README.md) - Frontend development instructions.
+
 ## 📚 Quick Links by Use Case
 
 ### I want to use the app RIGHT NOW
@@ -322,14 +333,14 @@ A: 1-2 seconds for passwords, 2-3 seconds for emails. See [CHECKLIST_REFERENCE.m
 
 ## ✨ What You Have
 
-✅ Complete HIBP integration  
-✅ Real-time breach detection  
-✅ Privacy-protected password checking  
-✅ Email breach verification  
-✅ Comprehensive documentation  
-✅ Visual guides and diagrams  
-✅ Quick reference materials  
-✅ Setup templates  
+✅ Complete HIBP integration<br>
+✅ Real-time breach detection<br>
+✅ Privacy-protected password checking<br>
+✅ Email breach verification<br>
+✅ Comprehensive documentation<br>
+✅ Visual guides and diagrams<br>
+✅ Quick reference materials<br>
+✅ Setup templates<br>
 
 ---
 
@@ -343,6 +354,6 @@ Choose your path:
 
 ---
 
-**Documentation Version**: 1.0  
-**Last Updated**: January 24, 2026  
+**Documentation Version**: 1.0<br>
+**Last Updated**: January 24, 2026<br>
 **HIBP Integration Status**: ✅ Complete

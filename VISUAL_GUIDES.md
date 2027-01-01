@@ -85,6 +85,20 @@
 
 ---
 
+## React/Flask Development Workspace
+
+```text
+Browser
+   │
+   ▼
+React dashboard (frontend, Vite development server)
+   │ API requests are proxied to localhost:5000
+   ▼
+Flask backend (backend/app.py)
+```
+
+The original Flask application under `project/` is retained separately. The React development server configuration is in `frontend/vite.config.js`.
+
 ## Password Checking - Data Flow
 
 ### K-Anonymity Model (Privacy Protected)
@@ -489,6 +503,6 @@ Layer 5: User Display
 
 ---
 
-**Visual Guide Version**: 1.0  
-**Last Updated**: January 24, 2026  
+**Visual Guide Version**: 1.0<br>
+**Last Updated**: January 24, 2026<br>
 **HIBP Integration**: ✅ Complete

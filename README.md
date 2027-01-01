@@ -73,6 +73,40 @@ http://localhost:5000
 
 ---
 
+## Additional React/Flask Workspace
+
+The repository also includes a React dashboard in `frontend/` and a Flask backend in `backend/`. The original `project/` application remains in place.
+
+Start the backend from the repository root:
+
+```powershell
+pip install -r backend/requirements.txt
+python backend/app.py
+```
+
+In a second terminal, start the frontend development server:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend development server proxies API requests to the Flask service on `http://localhost:5000`. See [frontend/README.md](frontend/README.md), [QUICK_START.md](QUICK_START.md), and [SETUP_GUIDE.md](SETUP_GUIDE.md) for workspace-specific guidance.
+
+### Provide the local wordlist
+
+The dictionary and mutation simulations, memorable-password generation, and local breach fallback use `backend/wordlists/common.txt`. The large wordlists are intentionally not included in Git. After cloning, provide a wordlist you are permitted to use:
+
+```powershell
+New-Item -ItemType Directory -Force backend\wordlists | Out-Null
+Copy-Item "C:\path\to\your-wordlist.txt" backend\wordlists\common.txt
+```
+
+On macOS or Linux, create `backend/wordlists/` and copy a plain-text, one-word-per-line list to `common.txt`. ASCII or Latin-1 text is supported. Restart the Flask backend after adding or replacing the file. `.txt` files in this directory are ignored by Git and should not be committed. `combined.txt` is not read by the current backend.
+
+If `common.txt` is missing or empty, the dashboard displays a warning; random password generation and other tools remain available, while wordlist-dependent features are marked unavailable.
+
 ## HIBP Integration Setup
 
 ### For Password Checking (Works Out of the Box!)
@@ -264,7 +298,7 @@ curl -X POST http://localhost:5000/check-email \
 **Solution**: HIBP might be down. Check: https://twitter.com/troyhunt
 
 ### API Key Rejected
-**Solution**: 
+**Solution**:
 1. Verify your key at https://haveibeenpwned.com/API/Key
 2. Make sure environment variable is set correctly
 3. Restart the application
@@ -329,6 +363,6 @@ This educational software is provided as-is for learning purposes.
 
 ---
 
-**Last Updated**: January 2026  
-**HIBP Integration Status**: ✅ Active & Tested  
+**Last Updated**: January 2026<br>
+**HIBP Integration Status**: ✅ Active & Tested<br>
 **Password Security**: 🔒 Fully Protected

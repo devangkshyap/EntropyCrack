@@ -152,7 +152,7 @@ $env:HIBP_API_KEY = "your_key_here"
 ```
 
 ### Issue: "API key rejected (401)"
-**Fix**: 
+**Fix**:
 1. Check key is correct at https://haveibeenpwned.com/API/Key
 2. Make sure environment variable is set: `$env:HIBP_API_KEY`
 3. Restart the application
@@ -255,6 +255,15 @@ Documentation/
 
 ---
 
+## Local React/Flask Workspace
+
+- [ ] Install backend dependencies with `pip install -r backend/requirements.txt`
+- [ ] Start the backend with `python backend/app.py`
+- [ ] Start the dashboard from `frontend/` with `npm install` and `npm run dev`
+- [ ] Keep local `.env` files, virtual environments, and `node_modules` out of commits
+
+The original `project/` application and its files remain in the repository alongside `backend/` and `frontend/`.
+
 ## Performance Notes
 
 ### Password Checking
@@ -349,6 +358,6 @@ Documentation/
 
 ---
 
-**Quick Status**: ✅ COMPLETE & TESTED  
-**Ready to Use**: YES - Works immediately!  
+**Quick Status**: ✅ COMPLETE & TESTED<br>
+**Ready to Use**: YES - Works immediately!<br>
 **API Key Optional**: YES - For email checker real data

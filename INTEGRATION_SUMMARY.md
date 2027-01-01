@@ -8,6 +8,10 @@ Your password security application now has **complete Have I Been Pwned (HIBP) A
 
 ## What Was Integrated
 
+### Additional Workspace Files
+
+The repository now also carries the local React dashboard and Flask backend in `frontend/` and `backend/`, plus their setup and architecture documentation. The existing `project/` application and its documentation are retained; use [README.md](README.md) and [QUICK_START.md](QUICK_START.md) for instructions on the added workspace.
+
 ### 1. **Password Breach Checking** ✅
 - **API**: `https://api.pwnedpasswords.com/range/`
 - **Authentication**: None required (free public API)
@@ -46,7 +50,7 @@ Email → Validate → Local Pattern Check → Warning/Safe
   - `hibp_email_lookup()` - Email breach lookup
   - `check_email_breach()` - Email checking with fallback
   - `check_email_breach_local()` - Local pattern detection
-  
+
 - ✅ [project/requirements.txt](project/requirements.txt) - Updated with dependencies
   - Added `requests==2.31.0` for API calls
   - Added `python-dotenv==1.0.0` for environment variables
@@ -394,7 +398,7 @@ Your application now has:
 
 ---
 
-**Integration Date**: January 24, 2026  
-**Last Updated**: January 24, 2026  
-**Status**: ✅ Production Ready  
+**Integration Date**: January 24, 2026<br>
+**Last Updated**: January 24, 2026<br>
+**Status**: ✅ Production Ready<br>
 **HIBP API**: ✅ Connected & Verified

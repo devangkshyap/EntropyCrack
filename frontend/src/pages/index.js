@@ -1,0 +1,9 @@
+export { KeywordBoost } from './PageTemplates';
+export { ComparePasswords } from './PageTemplates';
+export { SessionHistory } from './PageTemplates';
+export { PasswordQuiz } from './PageTemplates';
+export { PasswordAgeCalculator } from './PageTemplates';
+export { BatchAnalysis } from './PageTemplates';
+export { Reports } from './PageTemplates';
+export { AttackVisualization } from './PageTemplates';
+export { Settings } from './PageTemplates';
